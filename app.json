@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "techchazeadmin",
+    "slug": "techchazeadmin",
+    "userInterfaceStyle": "automatic",
+    "extra": {
+      "eas": {
+        "projectId": "2c2e0d06-0c59-4614-b858-a78a557c8ff0"
+      }
+    },
+    "android": {
+      "package": "com.techchaze.techchazeadmin"
+    }
+  }
+}

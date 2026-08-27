@@ -1,0 +1,75 @@
+{
+  "name": "techchaze-admin",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/react": "~18.2.79",
+    "eslint": "^8.21.0",
+    "prettier": "^3.0.3",
+    "prettier-plugin-tailwindcss": "^0.5.4",
+    "turbo": "^2.0.9",
+    "typescript": "~5.3.3"
+  },
+  "scripts": {
+    "native": "cd apps/expo && yarn run start",
+    "web": "cd apps/next && yarn run next"
+  },
+  "nohoist": [
+    "**/expo-router",
+    "**/expo-router/**"
+  ],
+  "packageManager": "yarn@1.22.22",
+  "dependencies": {
+    "@babel/plugin-proposal-export-namespace-from": "^7.18.9",
+    "@expo/vector-icons": "^14.0.2",
+    "@react-native-community/datetimepicker": "^8.2.0",
+    "@react-native-firebase/auth": "^21.6.1",
+    "@react-native-google-signin/google-signin": "^13.1.0",
+    "@react-navigation/native": "^7.0.12",
+    "@react-navigation/native-stack": "^7.1.13",
+    "@reduxjs/toolkit": "^2.5.1",
+    "@sanity/client": "^6.21.3",
+    "@tw-classed/react": "^1.7.0",
+    "autoprefixer": "^10.4.20",
+    "axios": "^1.7.9",
+    "babel-plugin-inline-dotenv": "^1.7.0",
+    "babel-plugin-transform-inline-environment-variables": "^0.4.4",
+    "babel-preset-expo": "^12.0.2",
+    "clsx": "^2.1.1",
+    "dotenv": "^16.4.5",
+    "expo-linking": "^7.0.3",
+    "firebase": "^10.13.2",
+    "formik": "^2.4.6",
+    "lottie-react": "^2.4.0",
+    "mini-css-extract-plugin": "^2.9.1",
+    "moment": "^2.30.1",
+    "nativewind": "^4.1.23",
+    "postcss": "^8.4.41",
+    "raf": "^3.4.1",
+    "react-datepicker": "^8.0.0",
+    "react-native": "^0.76.5",
+    "react-native-css-interop": "^0.1.22",
+    "react-native-reanimated": "~3.16.6",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.1.5",
+    "react-toastify": "^11.0.3",
+    "redux": "^5.0.1",
+    "redux-thunk": "^3.1.0",
+    "sharp": "^0.33.5",
+    "tailwind-merge": "^2.5.5",
+    "tailwindcss": "^3.4.15"
+  },
+  "overrides": {
+    "metro": "0.81.0",
+    "metro-resolver": "0.81.0",
+    "@react-native/gradle-plugin": "0.76.3"
+  },
+  "resolutions": {
+    "metro": "0.81.0",
+    "metro-resolver": "0.81.0",
+    "@react-native/gradle-plugin": "0.76.3"
+  }
+}

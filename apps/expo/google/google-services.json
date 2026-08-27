@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "731781444372",
+    "project_id": "techchaze-admin",
+    "storage_bucket": "techchaze-admin.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731781444372:android:8b21e7aa70367f919e4801",
+        "android_client_info": {
+          "package_name": "com.techchaze.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "731781444372-qltkbebee5b4vnf43aalolbbjiivk565.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgUo7IpswTpysm6Edr823fgnbTAEUbu5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "731781444372-qltkbebee5b4vnf43aalolbbjiivk565.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "731781444372-ourntec81l3n862see1df6e9v1k47tee.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.techchaze.admin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

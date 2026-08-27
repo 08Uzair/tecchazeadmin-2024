@@ -1,0 +1,27 @@
+//  AUTH
+export const AUTH = "AUTH ";
+export const FETCH_USER = "FETCH_USER";
+export const FETCH_USER_ID = "FETCH_USER_ID";
+export const LOGOUT = "LOGOUT";
+export const UPDATE_USER = "UPDATE_USER";
+
+// PROFILES
+export const CREATE_PROFILE = "CREATE_PROFILE";
+export const FETCH_PROFILES = "FETCH_PROFILES";
+export const FETCH_PROFILES_ID = "FETCH_PROFILES_ID";
+export const DELETE_PROFILES = "DELETE_PROFILES";
+export const UPDATE_PROFILES = "UPDATE_PROFILES";
+
+// PROJECTS
+export const CREATE_PROJECT = "CREATE_PROJECT";
+export const FETCH_PROJECTS = "FETCH_PROJECTS";
+export const FETCH_PROJECT_ID = "FETCH_PROJECT_ID";
+export const DELETE_PROJECTS = "DELETE_PROJECTS";
+export const UPDATE_PROJECTS = "UPDATE_PROJECTS";
+
+// TASKS
+export const CREATE_TASK = "CREATE_TASK";
+export const FETCH_TASKS = "FETCH_TASKS";
+export const FETCH_TASKS_ID = "FETCH_TASKS_ID";
+export const DELETE_TASKS = "DELETE_TASKS";
+export const UPDATE_TASKS = "UPDATE_TASKS";

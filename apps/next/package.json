@@ -1,0 +1,23 @@
+{
+  "name": "next-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@expo/next-adapter": "6.0.0",
+    "@lottiefiles/dotlottie-react": "^0.12.0",
+    "app": "*",
+    "moti": "^0.29.0",
+    "next": "^14.2.5",
+    "raf": "^3.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "17.0.21",
+    "eslint-config-next": "14.2.5"
+  }
+}
